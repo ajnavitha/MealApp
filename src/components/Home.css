@@ -1,0 +1,56 @@
+.home {
+    min-height: 80vh;
+    background: linear-gradient(to right, #fff5e6, #ffe0cc);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.home-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.left {
+    flex: 1;
+}
+
+.left h1 {
+    font-size: 50px;
+    color: palevioletred;
+    margin-bottom: 20px;
+}
+
+.left p {
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.left button {
+    padding: 14px 28px;
+    background-color: palevioletred;
+    border: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.left button:hover {
+    background-color: palevioletred;
+}
+
+.right {
+    flex: 1;
+    text-align: center;
+}
+
+.right img {
+    width: 450px;
+    max-width: 100%;
+}
